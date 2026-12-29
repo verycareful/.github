@@ -19,6 +19,21 @@ terms apply instead.
 Code copied from another project has to come under a compatible licence, and the pull
 request has to say where it came from.
 
+### File headers
+
+Every source file that can hold a comment starts with an SPDX line naming the
+repository's licence, and a copyright line. In an MIT repository, for example:
+
+```
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Sricharan Suresh (github.com/verycareful)
+```
+
+Use the file's own comment syntax and the same identifier as the repository's other
+files. The year is the year the file is written, and it stays the same when the file is
+edited later. If you want credit for a file you wrote, add your own copyright line
+beneath these two. A file copied from another project keeps its original header.
+
 ## Reporting a bug
 
 Open an issue with the **Bug report** form. One problem per issue. Write the title as
